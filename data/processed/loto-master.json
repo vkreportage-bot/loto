@@ -584102,5 +584102,129 @@
     "currency": "eur",
     "sourceArchive": "2019-present",
     "sourceEntry": "loto_201911.csv"
+  },
+  {
+    "drawId": "26143",
+    "drawNumber": "26143",
+    "drawSequence": null,
+    "date": "2026-11-30",
+    "day": "LUNDI",
+    "ruleSet": "modern-5-plus-chance",
+    "numbers": [
+      39,
+      15,
+      22,
+      17,
+      26
+    ],
+    "sortedNumbers": [
+      15,
+      17,
+      22,
+      26,
+      39
+    ],
+    "complementaryNumber": null,
+    "chanceNumber": 9,
+    "secondDraw": {
+      "numbers": [
+        2,
+        22,
+        25,
+        30,
+        46
+      ],
+      "sortedNumbers": [
+        2,
+        22,
+        25,
+        30,
+        46
+      ],
+      "prizeTiers": [
+        {
+          "rank": 1,
+          "winners": 2,
+          "payout": 50000
+        },
+        {
+          "rank": 2,
+          "winners": 175,
+          "payout": 596.1
+        },
+        {
+          "rank": 3,
+          "winners": 8089,
+          "payout": 33.1
+        },
+        {
+          "rank": 4,
+          "winners": 117819,
+          "payout": 3
+        }
+      ]
+    },
+    "prizeTiers": [
+      {
+        "rank": 1,
+        "winners": 0,
+        "payout": 2000000
+      },
+      {
+        "rank": 2,
+        "winners": 1,
+        "payout": 131767.8
+      },
+      {
+        "rank": 3,
+        "winners": 28,
+        "payout": 1148.6
+      },
+      {
+        "rank": 4,
+        "winners": 299,
+        "payout": 387.9
+      },
+      {
+        "rank": 5,
+        "winners": 1397,
+        "payout": 49.6
+      },
+      {
+        "rank": 6,
+        "winners": 13257,
+        "payout": 18.8
+      },
+      {
+        "rank": 7,
+        "winners": 19905,
+        "payout": 9.7
+      },
+      {
+        "rank": 8,
+        "winners": 181181,
+        "payout": 4.2
+      },
+      {
+        "rank": 9,
+        "winners": 245160,
+        "payout": 2.2
+      }
+    ],
+    "winningCodes": [
+      "L 3698 8249",
+      "C 5409 7646",
+      "N 5876 3029",
+      "B 4975 3001",
+      "J 0071 3388",
+      "N 0778 3074",
+      "L 9567 6252",
+      "G 4843 7201",
+      "J 6596 7939",
+      "L 4681 5274"
+    ],
+    "currency": "eur",
+    "sourceArchive": "2019-present",
+    "sourceEntry": "loto_201911.csv"
   }
 ]

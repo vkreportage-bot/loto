@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T03:10:13.562Z",
-  "totalDraws": 7698,
+  "generatedAt": "2026-12-01T11:02:10.567Z",
+  "totalDraws": 7699,
   "dateRange": {
     "first": "1976-05-19",
-    "last": "2026-11-28"
+    "last": "2026-11-30"
   },
   "byRuleSet": {
     "historic-6-plus-complementary": {
@@ -1306,399 +1306,399 @@
       ]
     },
     "modern-5-plus-chance": {
-      "draws": 2840,
+      "draws": 2841,
       "mainNumberFrequencies": [
         {
           "number": 1,
           "count": 293,
-          "draws": 2840,
-          "ratePerDraw": 0.10316901408450704,
+          "draws": 2841,
+          "ratePerDraw": 0.10313269975360788,
           "lastSeenDate": "2026-11-16",
-          "delayInDraws": 5
+          "delayInDraws": 6
         },
         {
           "number": 2,
           "count": 280,
-          "draws": 2840,
-          "ratePerDraw": 0.09859154929577464,
+          "draws": 2841,
+          "ratePerDraw": 0.09855684618092221,
           "lastSeenDate": "2026-11-23",
-          "delayInDraws": 2
+          "delayInDraws": 3
         },
         {
           "number": 3,
           "count": 305,
-          "draws": 2840,
-          "ratePerDraw": 0.1073943661971831,
+          "draws": 2841,
+          "ratePerDraw": 0.10735656458993312,
           "lastSeenDate": "2026-11-02",
-          "delayInDraws": 11
+          "delayInDraws": 12
         },
         {
           "number": 4,
           "count": 295,
-          "draws": 2840,
-          "ratePerDraw": 0.10387323943661972,
+          "draws": 2841,
+          "ratePerDraw": 0.10383667722632876,
           "lastSeenDate": "2026-11-11",
-          "delayInDraws": 7
+          "delayInDraws": 8
         },
         {
           "number": 5,
           "count": 293,
-          "draws": 2840,
-          "ratePerDraw": 0.10316901408450704,
+          "draws": 2841,
+          "ratePerDraw": 0.10313269975360788,
           "lastSeenDate": "2026-11-11",
-          "delayInDraws": 7
+          "delayInDraws": 8
         },
         {
           "number": 6,
           "count": 297,
-          "draws": 2840,
-          "ratePerDraw": 0.1045774647887324,
+          "draws": 2841,
+          "ratePerDraw": 0.10454065469904963,
           "lastSeenDate": "2026-11-16",
-          "delayInDraws": 5
+          "delayInDraws": 6
         },
         {
           "number": 7,
           "count": 297,
-          "draws": 2840,
-          "ratePerDraw": 0.1045774647887324,
+          "draws": 2841,
+          "ratePerDraw": 0.10454065469904963,
           "lastSeenDate": "2026-11-21",
-          "delayInDraws": 3
+          "delayInDraws": 4
         },
         {
           "number": 8,
           "count": 269,
-          "draws": 2840,
-          "ratePerDraw": 0.09471830985915493,
+          "draws": 2841,
+          "ratePerDraw": 0.09468497008095741,
           "lastSeenDate": "2026-11-14",
-          "delayInDraws": 6
+          "delayInDraws": 7
         },
         {
           "number": 9,
           "count": 293,
-          "draws": 2840,
-          "ratePerDraw": 0.10316901408450704,
+          "draws": 2841,
+          "ratePerDraw": 0.10313269975360788,
           "lastSeenDate": "2026-11-25",
-          "delayInDraws": 1
+          "delayInDraws": 2
         },
         {
           "number": 10,
           "count": 288,
-          "draws": 2840,
-          "ratePerDraw": 0.10140845070422536,
+          "draws": 2841,
+          "ratePerDraw": 0.10137275607180571,
           "lastSeenDate": "2026-11-23",
-          "delayInDraws": 2
+          "delayInDraws": 3
         },
         {
           "number": 11,
           "count": 271,
-          "draws": 2840,
-          "ratePerDraw": 0.0954225352112676,
+          "draws": 2841,
+          "ratePerDraw": 0.09538894755367829,
           "lastSeenDate": "2026-09-19",
-          "delayInDraws": 30
+          "delayInDraws": 31
         },
         {
           "number": 12,
           "count": 281,
-          "draws": 2840,
-          "ratePerDraw": 0.09894366197183098,
+          "draws": 2841,
+          "ratePerDraw": 0.09890883491728265,
           "lastSeenDate": "2026-11-21",
-          "delayInDraws": 3
+          "delayInDraws": 4
         },
         {
           "number": 13,
           "count": 327,
-          "draws": 2840,
-          "ratePerDraw": 0.11514084507042253,
+          "draws": 2841,
+          "ratePerDraw": 0.11510031678986272,
           "lastSeenDate": "2026-10-26",
-          "delayInDraws": 14
+          "delayInDraws": 15
         },
         {
           "number": 14,
           "count": 271,
-          "draws": 2840,
-          "ratePerDraw": 0.0954225352112676,
+          "draws": 2841,
+          "ratePerDraw": 0.09538894755367829,
           "lastSeenDate": "2026-11-11",
-          "delayInDraws": 7
+          "delayInDraws": 8
         },
         {
           "number": 15,
-          "count": 317,
-          "draws": 2840,
-          "ratePerDraw": 0.11161971830985916,
-          "lastSeenDate": "2026-11-28",
+          "count": 318,
+          "draws": 2841,
+          "ratePerDraw": 0.1119324181626188,
+          "lastSeenDate": "2026-11-30",
           "delayInDraws": 0
         },
         {
           "number": 16,
           "count": 301,
-          "draws": 2840,
-          "ratePerDraw": 0.10598591549295774,
+          "draws": 2841,
+          "ratePerDraw": 0.10594860964449138,
           "lastSeenDate": "2026-10-05",
-          "delayInDraws": 23
+          "delayInDraws": 24
         },
         {
           "number": 17,
-          "count": 288,
-          "draws": 2840,
-          "ratePerDraw": 0.10140845070422536,
-          "lastSeenDate": "2026-11-18",
-          "delayInDraws": 4
+          "count": 289,
+          "draws": 2841,
+          "ratePerDraw": 0.10172474480816614,
+          "lastSeenDate": "2026-11-30",
+          "delayInDraws": 0
         },
         {
           "number": 18,
           "count": 280,
-          "draws": 2840,
-          "ratePerDraw": 0.09859154929577464,
+          "draws": 2841,
+          "ratePerDraw": 0.09855684618092221,
           "lastSeenDate": "2026-11-04",
-          "delayInDraws": 10
+          "delayInDraws": 11
         },
         {
           "number": 19,
           "count": 265,
-          "draws": 2840,
-          "ratePerDraw": 0.09330985915492958,
+          "draws": 2841,
+          "ratePerDraw": 0.09327701513551566,
           "lastSeenDate": "2026-11-14",
-          "delayInDraws": 6
+          "delayInDraws": 7
         },
         {
           "number": 20,
           "count": 280,
-          "draws": 2840,
-          "ratePerDraw": 0.09859154929577464,
+          "draws": 2841,
+          "ratePerDraw": 0.09855684618092221,
           "lastSeenDate": "2026-11-25",
-          "delayInDraws": 1
+          "delayInDraws": 2
         },
         {
           "number": 21,
           "count": 279,
-          "draws": 2840,
-          "ratePerDraw": 0.0982394366197183,
+          "draws": 2841,
+          "ratePerDraw": 0.09820485744456177,
           "lastSeenDate": "2026-11-07",
-          "delayInDraws": 9
+          "delayInDraws": 10
         },
         {
           "number": 22,
-          "count": 318,
-          "draws": 2840,
-          "ratePerDraw": 0.1119718309859155,
-          "lastSeenDate": "2026-10-28",
-          "delayInDraws": 13
+          "count": 319,
+          "draws": 2841,
+          "ratePerDraw": 0.11228440689897923,
+          "lastSeenDate": "2026-11-30",
+          "delayInDraws": 0
         },
         {
           "number": 23,
           "count": 291,
-          "draws": 2840,
-          "ratePerDraw": 0.10246478873239437,
+          "draws": 2841,
+          "ratePerDraw": 0.10242872228088701,
           "lastSeenDate": "2026-11-07",
-          "delayInDraws": 9
+          "delayInDraws": 10
         },
         {
           "number": 24,
           "count": 296,
-          "draws": 2840,
-          "ratePerDraw": 0.10422535211267606,
+          "draws": 2841,
+          "ratePerDraw": 0.10418866596268919,
           "lastSeenDate": "2026-11-28",
-          "delayInDraws": 0
+          "delayInDraws": 1
         },
         {
           "number": 25,
           "count": 276,
-          "draws": 2840,
-          "ratePerDraw": 0.09718309859154929,
+          "draws": 2841,
+          "ratePerDraw": 0.09714889123548047,
           "lastSeenDate": "2026-11-21",
-          "delayInDraws": 3
+          "delayInDraws": 4
         },
         {
           "number": 26,
-          "count": 298,
-          "draws": 2840,
-          "ratePerDraw": 0.10492957746478873,
-          "lastSeenDate": "2026-10-17",
-          "delayInDraws": 18
+          "count": 299,
+          "draws": 2841,
+          "ratePerDraw": 0.1052446321717705,
+          "lastSeenDate": "2026-11-30",
+          "delayInDraws": 0
         },
         {
           "number": 27,
           "count": 289,
-          "draws": 2840,
-          "ratePerDraw": 0.1017605633802817,
+          "draws": 2841,
+          "ratePerDraw": 0.10172474480816614,
           "lastSeenDate": "2026-11-14",
-          "delayInDraws": 6
+          "delayInDraws": 7
         },
         {
           "number": 28,
           "count": 291,
-          "draws": 2840,
-          "ratePerDraw": 0.10246478873239437,
+          "draws": 2841,
+          "ratePerDraw": 0.10242872228088701,
           "lastSeenDate": "2026-10-28",
-          "delayInDraws": 13
+          "delayInDraws": 14
         },
         {
           "number": 29,
           "count": 302,
-          "draws": 2840,
-          "ratePerDraw": 0.10633802816901408,
+          "draws": 2841,
+          "ratePerDraw": 0.10630059838085182,
           "lastSeenDate": "2026-11-11",
-          "delayInDraws": 7
+          "delayInDraws": 8
         },
         {
           "number": 30,
           "count": 297,
-          "draws": 2840,
-          "ratePerDraw": 0.1045774647887324,
+          "draws": 2841,
+          "ratePerDraw": 0.10454065469904963,
           "lastSeenDate": "2026-11-23",
-          "delayInDraws": 2
+          "delayInDraws": 3
         },
         {
           "number": 31,
           "count": 308,
-          "draws": 2840,
-          "ratePerDraw": 0.10845070422535211,
+          "draws": 2841,
+          "ratePerDraw": 0.10841253079901443,
           "lastSeenDate": "2026-10-21",
-          "delayInDraws": 16
+          "delayInDraws": 17
         },
         {
           "number": 32,
           "count": 288,
-          "draws": 2840,
-          "ratePerDraw": 0.10140845070422536,
+          "draws": 2841,
+          "ratePerDraw": 0.10137275607180571,
           "lastSeenDate": "2026-11-28",
-          "delayInDraws": 0
+          "delayInDraws": 1
         },
         {
           "number": 33,
           "count": 282,
-          "draws": 2840,
-          "ratePerDraw": 0.09929577464788733,
+          "draws": 2841,
+          "ratePerDraw": 0.09926082365364308,
           "lastSeenDate": "2026-11-07",
-          "delayInDraws": 9
+          "delayInDraws": 10
         },
         {
           "number": 34,
           "count": 280,
-          "draws": 2840,
-          "ratePerDraw": 0.09859154929577464,
+          "draws": 2841,
+          "ratePerDraw": 0.09855684618092221,
           "lastSeenDate": "2026-10-07",
-          "delayInDraws": 22
+          "delayInDraws": 23
         },
         {
           "number": 35,
           "count": 293,
-          "draws": 2840,
-          "ratePerDraw": 0.10316901408450704,
+          "draws": 2841,
+          "ratePerDraw": 0.10313269975360788,
           "lastSeenDate": "2026-11-25",
-          "delayInDraws": 1
+          "delayInDraws": 2
         },
         {
           "number": 36,
           "count": 297,
-          "draws": 2840,
-          "ratePerDraw": 0.1045774647887324,
+          "draws": 2841,
+          "ratePerDraw": 0.10454065469904963,
           "lastSeenDate": "2026-10-14",
-          "delayInDraws": 19
+          "delayInDraws": 20
         },
         {
           "number": 37,
           "count": 284,
-          "draws": 2840,
-          "ratePerDraw": 0.1,
+          "draws": 2841,
+          "ratePerDraw": 0.09996480112636395,
           "lastSeenDate": "2026-11-09",
-          "delayInDraws": 8
+          "delayInDraws": 9
         },
         {
           "number": 38,
           "count": 310,
-          "draws": 2840,
-          "ratePerDraw": 0.10915492957746478,
+          "draws": 2841,
+          "ratePerDraw": 0.1091165082717353,
           "lastSeenDate": "2026-11-18",
-          "delayInDraws": 4
+          "delayInDraws": 5
         },
         {
           "number": 39,
-          "count": 261,
-          "draws": 2840,
-          "ratePerDraw": 0.09190140845070423,
-          "lastSeenDate": "2026-11-02",
-          "delayInDraws": 11
+          "count": 262,
+          "draws": 2841,
+          "ratePerDraw": 0.09222104892643436,
+          "lastSeenDate": "2026-11-30",
+          "delayInDraws": 0
         },
         {
           "number": 40,
           "count": 289,
-          "draws": 2840,
-          "ratePerDraw": 0.1017605633802817,
+          "draws": 2841,
+          "ratePerDraw": 0.10172474480816614,
           "lastSeenDate": "2026-11-21",
-          "delayInDraws": 3
+          "delayInDraws": 4
         },
         {
           "number": 41,
           "count": 331,
-          "draws": 2840,
-          "ratePerDraw": 0.11654929577464788,
+          "draws": 2841,
+          "ratePerDraw": 0.11650827173530447,
           "lastSeenDate": "2026-11-28",
-          "delayInDraws": 0
+          "delayInDraws": 1
         },
         {
           "number": 42,
           "count": 274,
-          "draws": 2840,
-          "ratePerDraw": 0.09647887323943662,
+          "draws": 2841,
+          "ratePerDraw": 0.09644491376275958,
           "lastSeenDate": "2026-11-25",
-          "delayInDraws": 1
+          "delayInDraws": 2
         },
         {
           "number": 43,
           "count": 273,
-          "draws": 2840,
-          "ratePerDraw": 0.09612676056338028,
+          "draws": 2841,
+          "ratePerDraw": 0.09609292502639916,
           "lastSeenDate": "2026-09-21",
-          "delayInDraws": 29
+          "delayInDraws": 30
         },
         {
           "number": 44,
           "count": 283,
-          "draws": 2840,
-          "ratePerDraw": 0.09964788732394367,
+          "draws": 2841,
+          "ratePerDraw": 0.09961281239000352,
           "lastSeenDate": "2026-10-24",
-          "delayInDraws": 15
+          "delayInDraws": 16
         },
         {
           "number": 45,
           "count": 292,
-          "draws": 2840,
-          "ratePerDraw": 0.1028169014084507,
+          "draws": 2841,
+          "ratePerDraw": 0.10278071101724745,
           "lastSeenDate": "2026-11-23",
-          "delayInDraws": 2
+          "delayInDraws": 3
         },
         {
           "number": 46,
           "count": 283,
-          "draws": 2840,
-          "ratePerDraw": 0.09964788732394367,
+          "draws": 2841,
+          "ratePerDraw": 0.09961281239000352,
           "lastSeenDate": "2026-11-21",
-          "delayInDraws": 3
+          "delayInDraws": 4
         },
         {
           "number": 47,
           "count": 279,
-          "draws": 2840,
-          "ratePerDraw": 0.0982394366197183,
+          "draws": 2841,
+          "ratePerDraw": 0.09820485744456177,
           "lastSeenDate": "2026-10-24",
-          "delayInDraws": 15
+          "delayInDraws": 16
         },
         {
           "number": 48,
           "count": 272,
-          "draws": 2840,
-          "ratePerDraw": 0.09577464788732394,
+          "draws": 2841,
+          "ratePerDraw": 0.09574093629003871,
           "lastSeenDate": "2026-09-28",
-          "delayInDraws": 26
+          "delayInDraws": 27
         },
         {
           "number": 49,
           "count": 293,
-          "draws": 2840,
-          "ratePerDraw": 0.10316901408450704,
+          "draws": 2841,
+          "ratePerDraw": 0.10313269975360788,
           "lastSeenDate": "2026-11-28",
-          "delayInDraws": 0
+          "delayInDraws": 1
         }
       ],
       "topPairs": [
@@ -1708,8 +1708,8 @@
             11
           ],
           "count": 44,
-          "draws": 2840,
-          "ratePerDraw": 0.015492957746478873
+          "draws": 2841,
+          "ratePerDraw": 0.015487504399859204
         },
         {
           "pair": [
@@ -1717,8 +1717,8 @@
             13
           ],
           "count": 42,
-          "draws": 2840,
-          "ratePerDraw": 0.014788732394366197
+          "draws": 2841,
+          "ratePerDraw": 0.014783526927138331
         },
         {
           "pair": [
@@ -1726,8 +1726,8 @@
             16
           ],
           "count": 41,
-          "draws": 2840,
-          "ratePerDraw": 0.014436619718309859
+          "draws": 2841,
+          "ratePerDraw": 0.014431538190777896
         },
         {
           "pair": [
@@ -1735,8 +1735,8 @@
             30
           ],
           "count": 40,
-          "draws": 2840,
-          "ratePerDraw": 0.014084507042253521
+          "draws": 2841,
+          "ratePerDraw": 0.014079549454417459
         },
         {
           "pair": [
@@ -1744,8 +1744,8 @@
             41
           ],
           "count": 39,
-          "draws": 2840,
-          "ratePerDraw": 0.013732394366197184
+          "draws": 2841,
+          "ratePerDraw": 0.013727560718057022
         },
         {
           "pair": [
@@ -1753,8 +1753,8 @@
             41
           ],
           "count": 39,
-          "draws": 2840,
-          "ratePerDraw": 0.013732394366197184
+          "draws": 2841,
+          "ratePerDraw": 0.013727560718057022
         },
         {
           "pair": [
@@ -1762,8 +1762,8 @@
             24
           ],
           "count": 38,
-          "draws": 2840,
-          "ratePerDraw": 0.013380281690140845
+          "draws": 2841,
+          "ratePerDraw": 0.013375571981696586
         },
         {
           "pair": [
@@ -1771,8 +1771,8 @@
             49
           ],
           "count": 37,
-          "draws": 2840,
-          "ratePerDraw": 0.013028169014084507
+          "draws": 2841,
+          "ratePerDraw": 0.013023583245336149
         },
         {
           "pair": [
@@ -1780,8 +1780,8 @@
             15
           ],
           "count": 37,
-          "draws": 2840,
-          "ratePerDraw": 0.013028169014084507
+          "draws": 2841,
+          "ratePerDraw": 0.013023583245336149
         },
         {
           "pair": [
@@ -1789,8 +1789,8 @@
             24
           ],
           "count": 37,
-          "draws": 2840,
-          "ratePerDraw": 0.013028169014084507
+          "draws": 2841,
+          "ratePerDraw": 0.013023583245336149
         },
         {
           "pair": [
@@ -1798,8 +1798,8 @@
             36
           ],
           "count": 37,
-          "draws": 2840,
-          "ratePerDraw": 0.013028169014084507
+          "draws": 2841,
+          "ratePerDraw": 0.013023583245336149
         },
         {
           "pair": [
@@ -1807,8 +1807,8 @@
             40
           ],
           "count": 37,
-          "draws": 2840,
-          "ratePerDraw": 0.013028169014084507
+          "draws": 2841,
+          "ratePerDraw": 0.013023583245336149
         },
         {
           "pair": [
@@ -1816,8 +1816,8 @@
             41
           ],
           "count": 37,
-          "draws": 2840,
-          "ratePerDraw": 0.013028169014084507
+          "draws": 2841,
+          "ratePerDraw": 0.013023583245336149
         },
         {
           "pair": [
@@ -1825,8 +1825,8 @@
             22
           ],
           "count": 36,
-          "draws": 2840,
-          "ratePerDraw": 0.01267605633802817
+          "draws": 2841,
+          "ratePerDraw": 0.012671594508975714
         },
         {
           "pair": [
@@ -1834,8 +1834,8 @@
             23
           ],
           "count": 36,
-          "draws": 2840,
-          "ratePerDraw": 0.01267605633802817
+          "draws": 2841,
+          "ratePerDraw": 0.012671594508975714
         },
         {
           "pair": [
@@ -1843,8 +1843,8 @@
             45
           ],
           "count": 36,
-          "draws": 2840,
-          "ratePerDraw": 0.01267605633802817
+          "draws": 2841,
+          "ratePerDraw": 0.012671594508975714
         },
         {
           "pair": [
@@ -1852,8 +1852,8 @@
             49
           ],
           "count": 36,
-          "draws": 2840,
-          "ratePerDraw": 0.01267605633802817
+          "draws": 2841,
+          "ratePerDraw": 0.012671594508975714
         },
         {
           "pair": [
@@ -1861,8 +1861,8 @@
             3
           ],
           "count": 35,
-          "draws": 2840,
-          "ratePerDraw": 0.01232394366197183
+          "draws": 2841,
+          "ratePerDraw": 0.012319605772615276
         },
         {
           "pair": [
@@ -1870,8 +1870,8 @@
             13
           ],
           "count": 35,
-          "draws": 2840,
-          "ratePerDraw": 0.01232394366197183
+          "draws": 2841,
+          "ratePerDraw": 0.012319605772615276
         },
         {
           "pair": [
@@ -1879,8 +1879,8 @@
             38
           ],
           "count": 35,
-          "draws": 2840,
-          "ratePerDraw": 0.01232394366197183
+          "draws": 2841,
+          "ratePerDraw": 0.012319605772615276
         },
         {
           "pair": [
@@ -1888,8 +1888,8 @@
             48
           ],
           "count": 35,
-          "draws": 2840,
-          "ratePerDraw": 0.01232394366197183
+          "draws": 2841,
+          "ratePerDraw": 0.012319605772615276
         },
         {
           "pair": [
@@ -1897,8 +1897,8 @@
             18
           ],
           "count": 35,
-          "draws": 2840,
-          "ratePerDraw": 0.01232394366197183
+          "draws": 2841,
+          "ratePerDraw": 0.012319605772615276
         },
         {
           "pair": [
@@ -1906,8 +1906,8 @@
             29
           ],
           "count": 35,
-          "draws": 2840,
-          "ratePerDraw": 0.01232394366197183
+          "draws": 2841,
+          "ratePerDraw": 0.012319605772615276
         },
         {
           "pair": [
@@ -1915,8 +1915,8 @@
             46
           ],
           "count": 35,
-          "draws": 2840,
-          "ratePerDraw": 0.01232394366197183
+          "draws": 2841,
+          "ratePerDraw": 0.012319605772615276
         },
         {
           "pair": [
@@ -1924,8 +1924,8 @@
             38
           ],
           "count": 35,
-          "draws": 2840,
-          "ratePerDraw": 0.01232394366197183
+          "draws": 2841,
+          "ratePerDraw": 0.012319605772615276
         },
         {
           "pair": [
@@ -1933,8 +1933,8 @@
             40
           ],
           "count": 35,
-          "draws": 2840,
-          "ratePerDraw": 0.01232394366197183
+          "draws": 2841,
+          "ratePerDraw": 0.012319605772615276
         },
         {
           "pair": [
@@ -1942,8 +1942,8 @@
             40
           ],
           "count": 34,
-          "draws": 2840,
-          "ratePerDraw": 0.011971830985915493
+          "draws": 2841,
+          "ratePerDraw": 0.01196761703625484
         },
         {
           "pair": [
@@ -1951,8 +1951,8 @@
             23
           ],
           "count": 34,
-          "draws": 2840,
-          "ratePerDraw": 0.011971830985915493
+          "draws": 2841,
+          "ratePerDraw": 0.01196761703625484
         },
         {
           "pair": [
@@ -1960,8 +1960,8 @@
             15
           ],
           "count": 34,
-          "draws": 2840,
-          "ratePerDraw": 0.011971830985915493
+          "draws": 2841,
+          "ratePerDraw": 0.01196761703625484
         },
         {
           "pair": [
@@ -1969,8 +1969,8 @@
             18
           ],
           "count": 34,
-          "draws": 2840,
-          "ratePerDraw": 0.011971830985915493
+          "draws": 2841,
+          "ratePerDraw": 0.01196761703625484
         },
         {
           "pair": [
@@ -1978,8 +1978,8 @@
             29
           ],
           "count": 34,
-          "draws": 2840,
-          "ratePerDraw": 0.011971830985915493
+          "draws": 2841,
+          "ratePerDraw": 0.01196761703625484
         },
         {
           "pair": [
@@ -1987,8 +1987,8 @@
             22
           ],
           "count": 34,
-          "draws": 2840,
-          "ratePerDraw": 0.011971830985915493
+          "draws": 2841,
+          "ratePerDraw": 0.01196761703625484
         },
         {
           "pair": [
@@ -1996,8 +1996,8 @@
             33
           ],
           "count": 34,
-          "draws": 2840,
-          "ratePerDraw": 0.011971830985915493
+          "draws": 2841,
+          "ratePerDraw": 0.01196761703625484
         },
         {
           "pair": [
@@ -2005,8 +2005,8 @@
             41
           ],
           "count": 34,
-          "draws": 2840,
-          "ratePerDraw": 0.011971830985915493
+          "draws": 2841,
+          "ratePerDraw": 0.01196761703625484
         },
         {
           "pair": [
@@ -2014,8 +2014,8 @@
             47
           ],
           "count": 34,
-          "draws": 2840,
-          "ratePerDraw": 0.011971830985915493
+          "draws": 2841,
+          "ratePerDraw": 0.01196761703625484
         },
         {
           "pair": [
@@ -2023,8 +2023,8 @@
             45
           ],
           "count": 34,
-          "draws": 2840,
-          "ratePerDraw": 0.011971830985915493
+          "draws": 2841,
+          "ratePerDraw": 0.01196761703625484
         },
         {
           "pair": [
@@ -2032,8 +2032,8 @@
             41
           ],
           "count": 34,
-          "draws": 2840,
-          "ratePerDraw": 0.011971830985915493
+          "draws": 2841,
+          "ratePerDraw": 0.01196761703625484
         },
         {
           "pair": [
@@ -2041,8 +2041,8 @@
             43
           ],
           "count": 34,
-          "draws": 2840,
-          "ratePerDraw": 0.011971830985915493
+          "draws": 2841,
+          "ratePerDraw": 0.01196761703625484
         },
         {
           "pair": [
@@ -2050,8 +2050,8 @@
             49
           ],
           "count": 34,
-          "draws": 2840,
-          "ratePerDraw": 0.011971830985915493
+          "draws": 2841,
+          "ratePerDraw": 0.01196761703625484
         },
         {
           "pair": [
@@ -2059,8 +2059,8 @@
             13
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2068,8 +2068,8 @@
             15
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2077,8 +2077,8 @@
             35
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2086,8 +2086,8 @@
             12
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2095,8 +2095,8 @@
             26
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2104,8 +2104,8 @@
             41
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2113,8 +2113,8 @@
             38
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2122,8 +2122,8 @@
             23
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2131,8 +2131,8 @@
             26
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2140,8 +2140,8 @@
             35
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2149,8 +2149,8 @@
             42
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2158,8 +2158,8 @@
             30
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2167,8 +2167,8 @@
             47
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2176,8 +2176,8 @@
             31
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2185,8 +2185,8 @@
             40
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2194,8 +2194,8 @@
             44
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2203,8 +2203,8 @@
             42
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2212,8 +2212,8 @@
             47
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2221,8 +2221,8 @@
             45
           ],
           "count": 33,
-          "draws": 2840,
-          "ratePerDraw": 0.011619718309859155
+          "draws": 2841,
+          "ratePerDraw": 0.011615628299894404
         },
         {
           "pair": [
@@ -2230,8 +2230,8 @@
             31
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2239,8 +2239,8 @@
             31
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2248,8 +2248,8 @@
             38
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2257,8 +2257,8 @@
             41
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2266,8 +2266,8 @@
             15
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2275,8 +2275,8 @@
             27
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2284,8 +2284,8 @@
             24
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2293,8 +2293,8 @@
             29
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2302,8 +2302,8 @@
             47
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2311,8 +2311,8 @@
             46
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2320,8 +2320,8 @@
             22
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2329,8 +2329,8 @@
             13
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2338,8 +2338,8 @@
             30
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2347,8 +2347,8 @@
             40
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2356,8 +2356,8 @@
             46
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2365,8 +2365,8 @@
             48
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2374,8 +2374,8 @@
             45
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2383,8 +2383,8 @@
             38
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2392,8 +2392,8 @@
             27
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2401,8 +2401,8 @@
             28
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2410,8 +2410,8 @@
             29
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2419,8 +2419,8 @@
             30
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2428,8 +2428,8 @@
             38
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2437,8 +2437,8 @@
             41
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2446,8 +2446,8 @@
             38
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2455,8 +2455,8 @@
             38
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2464,8 +2464,8 @@
             43
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2473,8 +2473,8 @@
             42
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2482,8 +2482,8 @@
             45
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2491,8 +2491,8 @@
             49
           ],
           "count": 32,
-          "draws": 2840,
-          "ratePerDraw": 0.011267605633802818
+          "draws": 2841,
+          "ratePerDraw": 0.011263639563533967
         },
         {
           "pair": [
@@ -2500,8 +2500,8 @@
             32
           ],
           "count": 31,
-          "draws": 2840,
-          "ratePerDraw": 0.010915492957746478
+          "draws": 2841,
+          "ratePerDraw": 0.010911650827173531
         },
         {
           "pair": [
@@ -2509,8 +2509,8 @@
             15
           ],
           "count": 31,
-          "draws": 2840,
-          "ratePerDraw": 0.010915492957746478
+          "draws": 2841,
+          "ratePerDraw": 0.010911650827173531
         },
         {
           "pair": [
@@ -2518,8 +2518,8 @@
             16
           ],
           "count": 31,
-          "draws": 2840,
-          "ratePerDraw": 0.010915492957746478
+          "draws": 2841,
+          "ratePerDraw": 0.010911650827173531
         },
         {
           "pair": [
@@ -2527,8 +2527,8 @@
             22
           ],
           "count": 31,
-          "draws": 2840,
-          "ratePerDraw": 0.010915492957746478
+          "draws": 2841,
+          "ratePerDraw": 0.010911650827173531
         },
         {
           "pair": [
@@ -2536,8 +2536,8 @@
             28
           ],
           "count": 31,
-          "draws": 2840,
-          "ratePerDraw": 0.010915492957746478
+          "draws": 2841,
+          "ratePerDraw": 0.010911650827173531
         },
         {
           "pair": [
@@ -2545,8 +2545,8 @@
             35
           ],
           "count": 31,
-          "draws": 2840,
-          "ratePerDraw": 0.010915492957746478
+          "draws": 2841,
+          "ratePerDraw": 0.010911650827173531
         },
         {
           "pair": [
@@ -2554,8 +2554,8 @@
             42
           ],
           "count": 31,
-          "draws": 2840,
-          "ratePerDraw": 0.010915492957746478
+          "draws": 2841,
+          "ratePerDraw": 0.010911650827173531
         },
         {
           "pair": [
@@ -2563,8 +2563,8 @@
             49
           ],
           "count": 31,
-          "draws": 2840,
-          "ratePerDraw": 0.010915492957746478
+          "draws": 2841,
+          "ratePerDraw": 0.010911650827173531
         },
         {
           "pair": [
@@ -2572,8 +2572,8 @@
             13
           ],
           "count": 31,
-          "draws": 2840,
-          "ratePerDraw": 0.010915492957746478
+          "draws": 2841,
+          "ratePerDraw": 0.010911650827173531
         },
         {
           "pair": [
@@ -2581,8 +2581,8 @@
             29
           ],
           "count": 31,
-          "draws": 2840,
-          "ratePerDraw": 0.010915492957746478
+          "draws": 2841,
+          "ratePerDraw": 0.010911650827173531
         },
         {
           "pair": [
@@ -2590,8 +2590,8 @@
             7
           ],
           "count": 31,
-          "draws": 2840,
-          "ratePerDraw": 0.010915492957746478
+          "draws": 2841,
+          "ratePerDraw": 0.010911650827173531
         },
         {
           "pair": [
@@ -2599,8 +2599,8 @@
             13
           ],
           "count": 31,
-          "draws": 2840,
-          "ratePerDraw": 0.010915492957746478
+          "draws": 2841,
+          "ratePerDraw": 0.010911650827173531
         }
       ]
     }
@@ -3003,82 +3003,82 @@
     {
       "number": 1,
       "count": 296,
-      "draws": 2840,
-      "ratePerDraw": 0.10422535211267606,
+      "draws": 2841,
+      "ratePerDraw": 0.10418866596268919,
       "lastSeenDate": "2026-11-23",
-      "delayInDraws": 2
+      "delayInDraws": 3
     },
     {
       "number": 2,
       "count": 278,
-      "draws": 2840,
-      "ratePerDraw": 0.09788732394366197,
+      "draws": 2841,
+      "ratePerDraw": 0.09785286870820134,
       "lastSeenDate": "2026-11-14",
-      "delayInDraws": 6
+      "delayInDraws": 7
     },
     {
       "number": 3,
       "count": 283,
-      "draws": 2840,
-      "ratePerDraw": 0.09964788732394367,
+      "draws": 2841,
+      "ratePerDraw": 0.09961281239000352,
       "lastSeenDate": "2026-11-28",
-      "delayInDraws": 0
+      "delayInDraws": 1
     },
     {
       "number": 4,
       "count": 285,
-      "draws": 2840,
-      "ratePerDraw": 0.10035211267605634,
+      "draws": 2841,
+      "ratePerDraw": 0.1003167898627244,
       "lastSeenDate": "2026-11-07",
-      "delayInDraws": 9
+      "delayInDraws": 10
     },
     {
       "number": 5,
       "count": 299,
-      "draws": 2840,
-      "ratePerDraw": 0.10528169014084507,
+      "draws": 2841,
+      "ratePerDraw": 0.1052446321717705,
       "lastSeenDate": "2026-11-04",
-      "delayInDraws": 10
+      "delayInDraws": 11
     },
     {
       "number": 6,
       "count": 255,
-      "draws": 2840,
-      "ratePerDraw": 0.0897887323943662,
+      "draws": 2841,
+      "ratePerDraw": 0.0897571277719113,
       "lastSeenDate": "2026-09-23",
-      "delayInDraws": 28
+      "delayInDraws": 29
     },
     {
       "number": 7,
       "count": 315,
-      "draws": 2840,
-      "ratePerDraw": 0.11091549295774648,
+      "draws": 2841,
+      "ratePerDraw": 0.11087645195353749,
       "lastSeenDate": "2026-11-18",
-      "delayInDraws": 4
+      "delayInDraws": 5
     },
     {
       "number": 8,
       "count": 262,
-      "draws": 2840,
-      "ratePerDraw": 0.09225352112676057,
+      "draws": 2841,
+      "ratePerDraw": 0.09222104892643436,
       "lastSeenDate": "2026-11-25",
-      "delayInDraws": 1
+      "delayInDraws": 2
     },
     {
       "number": 9,
-      "count": 290,
-      "draws": 2840,
-      "ratePerDraw": 0.10211267605633803,
-      "lastSeenDate": "2026-11-21",
-      "delayInDraws": 3
+      "count": 291,
+      "draws": 2841,
+      "ratePerDraw": 0.10242872228088701,
+      "lastSeenDate": "2026-11-30",
+      "delayInDraws": 0
     },
     {
       "number": 10,
       "count": 277,
-      "draws": 2840,
-      "ratePerDraw": 0.09753521126760563,
+      "draws": 2841,
+      "ratePerDraw": 0.0975008799718409,
       "lastSeenDate": "2026-10-24",
-      "delayInDraws": 15
+      "delayInDraws": 16
     }
   ]
 }
