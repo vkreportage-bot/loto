@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "FDJ",
   "historyPage": "https://www.fdj.fr/jeux-de-tirage/loto/historique",
-  "generatedAt": "2026-12-01T11:02:09.711Z",
+  "generatedAt": "2026-12-03T21:39:15.813Z",
   "archives": [
     {
       "id": "2019-present",
@@ -10,14 +10,14 @@
       "url": "https://www.sto.api.fdj.fr/anonymous/service-draw-info/v3/documentations/1a2b3c4d-9876-4562-b3fc-2c963f66afp6",
       "order": 5,
       "file": "data/raw/archives/2019-present.zip",
-      "bytes": 189492,
-      "sha256": "c4b6c3f1ca361ddcdd8811fcc3e9eeb12580cc143f9296884b3131f46b6a2ab1",
+      "bytes": 189654,
+      "sha256": "0d8c9c015c64f3123a74af2233b54908bc4056f997c45ffa65063717f1b5d4cc",
       "contentType": "application/zip",
       "finalUrl": "https://www.sto.api.fdj.fr/anonymous/service-draw-info/v3/documentations/1a2b3c4d-9876-4562-b3fc-2c963f66afp6",
       "csvEntries": [
         "loto_201911.csv"
       ],
-      "downloadedAt": "2026-12-01T11:02:09.710Z"
+      "downloadedAt": "2026-12-03T21:39:15.812Z"
     },
     {
       "id": "2019-02-to-2019-11",
