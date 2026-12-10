@@ -584598,5 +584598,129 @@
     "currency": "eur",
     "sourceArchive": "2019-present",
     "sourceEntry": "loto_201911.csv"
+  },
+  {
+    "drawId": "26147",
+    "drawNumber": "26147",
+    "drawSequence": null,
+    "date": "2026-12-09",
+    "day": "MERCREDI",
+    "ruleSet": "modern-5-plus-chance",
+    "numbers": [
+      20,
+      25,
+      45,
+      31,
+      33
+    ],
+    "sortedNumbers": [
+      20,
+      25,
+      31,
+      33,
+      45
+    ],
+    "complementaryNumber": null,
+    "chanceNumber": 5,
+    "secondDraw": {
+      "numbers": [
+        4,
+        8,
+        33,
+        38,
+        41
+      ],
+      "sortedNumbers": [
+        4,
+        8,
+        33,
+        38,
+        41
+      ],
+      "prizeTiers": [
+        {
+          "rank": 1,
+          "winners": 1,
+          "payout": 121870
+        },
+        {
+          "rank": 2,
+          "winners": 183,
+          "payout": 751.1
+        },
+        {
+          "rank": 3,
+          "winners": 8307,
+          "payout": 42.5
+        },
+        {
+          "rank": 4,
+          "winners": 133741,
+          "payout": 3
+        }
+      ]
+    },
+    "prizeTiers": [
+      {
+        "rank": 1,
+        "winners": 0,
+        "payout": 3000000
+      },
+      {
+        "rank": 2,
+        "winners": 2,
+        "payout": 77312.3
+      },
+      {
+        "rank": 3,
+        "winners": 33,
+        "payout": 1143.6
+      },
+      {
+        "rank": 4,
+        "winners": 232,
+        "payout": 586.7
+      },
+      {
+        "rank": 5,
+        "winners": 1692,
+        "payout": 48
+      },
+      {
+        "rank": 6,
+        "winners": 12151,
+        "payout": 24
+      },
+      {
+        "rank": 7,
+        "winners": 25091,
+        "payout": 9
+      },
+      {
+        "rank": 8,
+        "winners": 187936,
+        "payout": 4.7
+      },
+      {
+        "rank": 9,
+        "winners": 370364,
+        "payout": 2.2
+      }
+    ],
+    "winningCodes": [
+      "M 9212 7607",
+      "I 5782 3083",
+      "R 1867 7989",
+      "R 9481 3993",
+      "T 6538 4385",
+      "J 6904 2763",
+      "O 3774 5577",
+      "G 3355 9547",
+      "D 3165 7052",
+      "I 3092 0278"
+    ],
+    "currency": "eur",
+    "sourceArchive": "2019-present",
+    "sourceEntry": "loto_201911.csv"
   }
 ]
