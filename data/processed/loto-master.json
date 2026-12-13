@@ -584722,5 +584722,129 @@
     "currency": "eur",
     "sourceArchive": "2019-present",
     "sourceEntry": "loto_201911.csv"
+  },
+  {
+    "drawId": "26148",
+    "drawNumber": "26148",
+    "drawSequence": null,
+    "date": "2026-12-12",
+    "day": "SAMEDI",
+    "ruleSet": "modern-5-plus-chance",
+    "numbers": [
+      16,
+      47,
+      9,
+      33,
+      32
+    ],
+    "sortedNumbers": [
+      9,
+      16,
+      32,
+      33,
+      47
+    ],
+    "complementaryNumber": null,
+    "chanceNumber": 9,
+    "secondDraw": {
+      "numbers": [
+        4,
+        11,
+        17,
+        24,
+        44
+      ],
+      "sortedNumbers": [
+        4,
+        11,
+        17,
+        24,
+        44
+      ],
+      "prizeTiers": [
+        {
+          "rank": 1,
+          "winners": 3,
+          "payout": 58848
+        },
+        {
+          "rank": 2,
+          "winners": 605,
+          "payout": 249.9
+        },
+        {
+          "rank": 3,
+          "winners": 20975,
+          "payout": 18.5
+        },
+        {
+          "rank": 4,
+          "winners": 250759,
+          "payout": 3
+        }
+      ]
+    },
+    "prizeTiers": [
+      {
+        "rank": 1,
+        "winners": 1,
+        "payout": 4000000
+      },
+      {
+        "rank": 2,
+        "winners": 0,
+        "payout": 236650.9
+      },
+      {
+        "rank": 3,
+        "winners": 46,
+        "payout": 6400.2
+      },
+      {
+        "rank": 4,
+        "winners": 403,
+        "payout": 516.9
+      },
+      {
+        "rank": 5,
+        "winners": 2103,
+        "payout": 59.1
+      },
+      {
+        "rank": 6,
+        "winners": 17678,
+        "payout": 25.3
+      },
+      {
+        "rank": 7,
+        "winners": 31558,
+        "payout": 11
+      },
+      {
+        "rank": 8,
+        "winners": 274224,
+        "payout": 5
+      },
+      {
+        "rank": 9,
+        "winners": 467562,
+        "payout": 2.2
+      }
+    ],
+    "winningCodes": [
+      "C 2542 4913",
+      "O 8504 2514",
+      "N 7572 6059",
+      "S 5444 7172",
+      "P 7983 3884",
+      "C 1278 7112",
+      "O 0283 2484",
+      "D 9722 1908",
+      "M 6233 6675",
+      "D 0279 6781"
+    ],
+    "currency": "eur",
+    "sourceArchive": "2019-present",
+    "sourceEntry": "loto_201911.csv"
   }
 ]
