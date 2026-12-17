@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T16:07:29.013Z",
-  "draws": 7705,
+  "generatedAt": "2026-12-17T02:37:09.592Z",
+  "draws": 7706,
   "historic": 4858,
-  "modern": 2847,
+  "modern": 2848,
   "dateRange": {
     "first": "1976-05-19",
-    "last": "2026-12-14"
+    "last": "2026-12-16"
   },
-  "expectedLatestDraw": "2026-12-14",
+  "expectedLatestDraw": "2026-12-16",
   "errors": 0,
   "warnings": 0,
   "issues": []
